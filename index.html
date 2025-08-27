@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+    <link rel="stylesheet" href="style.css">
+
+    <title>Flip the coin | devChallenges.io</title>
+
+    
+  </head>
+  <body>
+    <header>
+      <h1>Flip the coin</h1>
+    <p>Press the coin or the button to flip the coin.</p>
+    </header>
+    <main>
+      <div class="coins" id="flip">
+        <img id="coin-head" class="visible" src="resources\heads.svg">
+       <img id="coin-tail" class="hidden" src="resources\tails.svg">
+      </div>       
+        <img class="shadow" src="resources\shadow.svg">
+        <div class="coin-text" >
+              <p id="result">Heads</p>    
+        </div>
+      
+        <button id="mybtn">RANDOM</button>
+    </main>
+
+
+    <div class="author-info">
+      Coded by <a href="#">Your Name Here</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a
+      >.
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
